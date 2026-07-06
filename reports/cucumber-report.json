@@ -1,0 +1,157 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "php-travel-flight-search;search-one-way-flight",
+        "keyword": "Scenario Outline",
+        "line": 38,
+        "name": "Search One Way Flight",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 613353799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 26,
+            "name": "User launches the PHP Travels Flight page",
+            "match": {
+              "location": "features\\stepDefinitions\\PHPTravelSteps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3325096900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "User selects trip",
+            "match": {
+              "location": "features\\stepDefinitions\\PHPTravelSteps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1108611299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 29,
+            "name": "User selects origin as \"Mumbai, Maharashtra, India\"",
+            "match": {
+              "location": "features\\stepDefinitions\\PHPTravelSteps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2440776600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 30,
+            "name": "User selects destination as \"Pune, Maharashtra, India\"",
+            "match": {
+              "location": "features\\stepDefinitions\\PHPTravelSteps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2248065399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 31,
+            "name": "User selects departure date \"25-July-2026\"",
+            "match": {
+              "location": "features\\stepDefinitions\\PHPTravelSteps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 226789800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 32,
+            "name": "User selects 2 adults",
+            "match": {
+              "location": "features\\stepDefinitions\\PHPTravelSteps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 449500599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "User clicks Search button",
+            "match": {
+              "location": "features\\stepDefinitions\\PHPTravelSteps.ts:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 486444899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 34,
+            "name": "Flight search results should be displayed",
+            "match": {
+              "location": "features\\stepDefinitions\\PHPTravelSteps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7265213800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 507567199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1666299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@flight",
+            "line": 23
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "php-travel-flight-search",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "PHP Travel Flight Search",
+    "tags": [],
+    "uri": "features\\PHPTravel.feature"
+  }
+]
